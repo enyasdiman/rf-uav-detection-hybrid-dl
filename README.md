@@ -154,3 +154,10 @@ Modelin performansını, açıklanabilirliğini ve zorlu saha koşullarına daya
 - [ ] **v2 (Adım 1 - 4 Kanallı Faz/Genlik Zarfı & FFT Spektral Öznitelikleri):** Ham `[I, Q]` kanallarına ek olarak Anlık Genlik Zarfı $|z(t)| = \sqrt{I^2+Q^2}$ ve Anlık Faz/Frekans $\phi(t) = \text{atan2}(Q,I)/\pi$ kanallarının (`4x256`) eklenmesi.
 - [ ] **v3 (Adım 2 - Kanal Dikkat Mekanizması [Squeeze-and-Excitation / SE-ResNet] & Karar Eşiği Optimizasyonu):** Kaçırılan drone sayısını (`FN = 6`) sıfıra indirmek için SE-Attention blokları ve ROC tabanlı karar eşiği (threshold) kalibrasyonu.
 - [ ] **v4 (Adım 3 - 3 Sınıflı Çoklu Sınıflandırma [Drone vs WiFi vs Bluetooth] & Eğitim/ROC-AUC Eğrileri):** Ortamdaki sinyalin yalnızca drone olup olmadığını değil, türünü de (`Class 0: Drone`, `Class 1: WiFi`, `Class 2: Bluetooth`) ayırt eden model ve kapsamlı görsel analiz grafikleri (Loss/Accuracy Curves + ROC-AUC).
+
+---
+
+## Veri Seti Atfı ve Lisans
+
+* **Veri Seti:** Çalışmada kullanılan *"Synthetic RF Spectrograms and IQ Signals for UAV Detection (2.4 GHz band)"* (Aloui et al., Mendeley Data) veri seti kendi açık akademik lisansı (CC BY 4.0) kapsamında referans gösterilmiş olup ham veri dosyaları bu depoda yeniden dağıtılmamaktadır.
+* **Yazılım Lisansı:** Bu depodaki tüm kaynak kodları ve analiz betikleri [MIT Lisansı](LICENSE) altında lisanslanmıştır (`Copyright (c) 2026 Eda Nur Yasdıman`).
